@@ -17,12 +17,12 @@ public class UserModel {
     @Column(nullable = false)
     private String nome;
 
-    @NotBlank(message = "O e-mail é obrigatório!")
-    @Email(message = "E-mail inválido!")
+    @NotBlank(message = "Email is a must!")
+    @Email(message = "Invalid email!")
     @Column(unique = true, nullable = false)
     private String email;
 
-    @Min(value = 1, message = "Infome um valor maior que 1")
+    @Min(value = 1, message = "Infuse a value greater than 1")
     private int idade;
 
     public UserModel() {
