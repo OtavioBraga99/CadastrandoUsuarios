@@ -13,7 +13,7 @@ public class UserModel {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank(message = "O nome é obrigatório!")
+    @NotBlank(message = "The name is mandatory!")
     @Column(nullable = false)
     private String nome;
 
